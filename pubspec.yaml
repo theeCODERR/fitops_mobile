@@ -1,0 +1,34 @@
+name: fitops_mobile
+description: FitOps gym management — Android app sharing Firebase with the web console.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.13.0
+  firebase_auth: ^5.5.2
+  cloud_firestore: ^5.6.6
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.8.1
+  intl: ^0.20.2
+  shared_preferences: ^2.5.3
+  google_fonts: ^6.2.1
+  fl_chart: ^0.70.2
+  mobile_scanner: ^7.0.1
+  uuid: ^4.5.1
+  image_picker: ^1.1.2
+  path_provider: ^2.1.5
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
